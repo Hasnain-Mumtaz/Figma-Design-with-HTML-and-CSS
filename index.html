@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <nav class="navbar">
+      <!-- Logo Grp -->
+      <div class="logo-container">
+        <img src="./assets/logo.svg" alt="One & Ready Logo" class="logo" />
+        <p class="logo-subtext">Advertising</p>
+      </div>
+
+      <!-- Nav Links and Action Button - Grouped -->
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="#">Drivers</a></li>
+          <li><a href="#">Advertisers</a></li>
+        </ul>
+
+        <button class="btn-dark">Become Our Partner</button>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <!-- Hero's main content -->
+      <div class="hero-contents">
+        <h1>
+          Rideshare <br />
+          <span class="yellow-bg">Entertainment</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle">Let's Get The Show On The Road.</p>
+
+        <!-- Action Btns -->
+        <div class="hero-buttons">
+          <button class="yellow-btn">
+            Advertisers <br />
+            <span class="text-small">Get Started</span>
+          </button>
+
+          <button class="outline-btn">
+            Join Us Drivers <br />
+            <span class="text-small">Instant Activation</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section">
+      <div class="experience-imgs">
+        <img
+          src="./assets/taxi-garage.jpg"
+          class="garage-img"
+          alt="garage-img"
+        />
+        <img
+          src="./assets/car-interior.jpg"
+          class="car-interior-img"
+          alt="car-interior"
+        />
+        <img src="./assets/play-icon.svg" class="play-icon" alt="play-icon" />
+      </div>
+
+      <div class="experience-text">
+        <h2 class="main-text">
+          The One & Ready <br />
+          Advertising
+          <span class="yellow-bg">Experience</span>
+        </h2>
+        <br />
+        <p class="experience-subtitle">Let's Get The Show On The Road.</p>
+        <br />
+        <div class="experience-buttons">
+          <button class="yellow-btn">
+            Advertisers <br />
+            <span class="text-small">Get Started</span>
+          </button>
+
+          <button class="dark-btn">
+            Join Us Drivers <br />
+            <span class="text-small">Instant Activation</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sign Up Section -->
+    <section class="signup-section">
+      <!-- The Form Container -->
+      <div class="signup-left">
+        <div class="signup-text">
+          <p class="signup-subtitle">Driver's Signup Form</p>
+          <h2 class="signup-heading">
+            Drivers Sign up
+            <span class="yellow-bg">Here</span>
+          </h2>
+        </div>
+
+        <form class="driver-form">
+          <!-- Row 1 for names -->
+          <div class="signup-rows">
+            <div class="row1">
+              <input type="text" placeholder="First Name" />
+              <input type="text" placeholder="Last Name" />
+            </div>
+            <!-- Row 2 for contact -->
+            <div class="row2">
+              <input type="email" placeholder="Email" />
+              <input type="tel" placeholder="Mobile Number" />
+            </div>
+          </div>
+          <!-- Row 3 Qs box (Dark) -->
+          <div class="input-row question-row">
+            <!-- Dark box 1 -->
+            <div class="dark-box">
+              <p>Type of tablet do you have.</p>
+              <div class="radio-grid">
+                <label> <input type="radio" name="tablet" />Andriod </label>
+                <label> <input type="radio" name="tablet" />Apple </label>
+                <label> <input type="radio" name="tablet" />Amazon Fire </label>
+                <label> <input type="radio" name="tablet" />Don't Have </label>
+              </div>
+            </div>
+
+            <!-- Dark Box 2 -->
+            <div class="dark-box">
+              <p class="subtitle-darkbox2">
+                Do you agree to be texted
+                <br />
+                and called lightly?
+              </p>
+              <div class="radio-grid">
+                <label>
+                  <input type="radio" name="text" value="yes" />Yes
+                </label>
+                <label> <input type="radio" name="text" value="no" />No </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="free-ship">
+            <p>Would you like us to ship you a free mount?</p>
+            <label for="free-mount">
+              <input type="radio" name="ship" value="yes" id="free-mount" />Yes
+              - Ship me a free mount.
+            </label>
+            <label for="no">
+              <input type="radio" name="ship" value="no" id="no" />No - I
+              already have one.
+            </label>
+          </div>
+
+          <!-- Address Fields (Stacked) -->
+          <div class="address-group">
+            <p>Provide us with your address, so we know where you drive</p>
+            <input type="text" placeholder="Address" />
+
+            <p>Street Address</p>
+            <input type="text" placeholder="Address" />
+
+            <div class="input-row2">
+              <div class="half">
+                <p>City</p>
+                <input type="text" placeholder="Address" />
+              </div>
+              <div class="half">
+                <p>State/Province/Region</p>
+                <input type="text" placeholder="Address" />
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="signup-right">
+        <img
+          src="./assets/yellow-car.png"
+          alt="yellow-car"
+          class="yellow-car"
+        />
+      </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+
+    <section class="benefits-section">
+      <h2 class="benefit-heading">
+        Why Drive With
+        <span class="yellow-text">ONE & READY</span>
+        <br />
+        <span class="yellow-text">Advertising?</span>
+      </h2>
+    </section>
+
+    <!-- Cards Section -->
+
+    <div class="benefit-container">
+      <div class="benefit-card">
+        <img src="./assets/car-interior.jpg" alt="" />
+        <div class="card-body">
+          <h3 class="card-heading">ENTERTAIN PASSENGERS</h3>
+          <p class="card-paragraph">
+            Give your passengers the luxury of entertainment. We publish
+            premium, short form content that's sure to captivate your
+            passengers.
+          </p>
+        </div>
+      </div>
+
+      <div class="benefit-card">
+        <img src="./assets/fare-paying.png" alt="" />
+        <div class="card-body">
+          <h3 class="card-heading">EARN MORE TIPS</h3>
+          <p class="card-paragraph">
+            Drivers have seen a 200% increase in tips by entertaining passengers
+            with ONE & ONLY Advertisement.
+          </p>
+        </div>
+      </div>
+
+      <div class="benefit-card">
+        <img src="./assets/showing-detaills.png" alt="" />
+        <div class="card-body">
+          <h3 class="card-heading">EARN HIGHER RATINGS</h3>
+          <p class="card-paragraph">
+            Drivers continue to report positive reviews, higher tips & ratings
+            with ONE & ONLY Advertisement.
+          </p>
+        </div>
+      </div>
+
+      <div class="benefit-card">
+        <img src="./assets/buisnessman-phone.png" alt="" />
+        <div class="card-body">
+          <h3 class="card-heading">QUALIFY FOR CAMPAIGNS</h3>
+          <p class="card-paragraph">
+            Drivers can qualify for paid campaigns as they become available.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="brand-col">
+        <div class="logo-footer">
+          <img
+            src="./assets/ONE & READY.svg"
+            alt="One & Ready Logo"
+            class="logo"
+          />
+          <p class="logo-subtext">Advertising</p>
+          <p class="small-subtext">
+            Lorem Ipsum is simply dummy text of the <br />
+            printing and typesetting industry.
+          </p>
+        </div>
+      </div>
+      <div class="links-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Press & Media</a></li>
+          <li><a href="#">Driver Support</a></li>
+        </ul>
+      </div>
+      <div class="contact-link links-col">
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="social-col">
+        <h4>Get In Touch</h4>
+        <div class="social-icons">
+          <span
+            ><a href="#"><img src="./assets/twiter-icon.svg" alt="twiter" /></a
+          ></span>
+          <span
+            ><a href="#"
+              ><img src="./assets/Instagram-icon.svg" alt="instagram" /></a
+          ></span>
+          <span
+            ><a href="#"
+              ><img src="./assets/facebook-icon.svg" alt="facebook" /></a
+          ></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
