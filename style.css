@@ -390,6 +390,7 @@ ul.nav-links a {
   gap: 12px;
   max-width: 1000px;
   margin: -160px auto 75px;
+  perspective: 1000px;
 }
 
 .benefit-card {
@@ -397,6 +398,24 @@ ul.nav-links a {
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.benefit-card {
+   transition: .45s ease;
+}
+
+.benefit-card img {
+    transition: .5s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-45px) scale(1.08) rotateX(4deg);
+    z-index: 10;
+    box-shadow: 0 25px 50px rgba(0,0,0,.35);
+}
+
+.benefit-card:hover img {
+    transform: scale(1.12);
 }
 
 .benefit-card img {
